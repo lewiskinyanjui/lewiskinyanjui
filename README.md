@@ -1,89 +1,80 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kinyanjui Lewis</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## <i class="fa-solid fa-thumbtack"></i> About Me
-- <i class="fa-solid fa-laptop-code"></i> **Full-Stack Software Engineer** building web apps, e-commerce platforms, and APIs with **React, TypeScript, Python, Django, and PostgreSQL**
-- <i class="fa-solid fa-shield-halved"></i> **Cybersecurity & AI Builder** focused on network forensics, Linux security labs, and local AI assistants
-- <i class="fa-solid fa-plane"></i> **Aviation Tech Enthusiast** exploring flight deck prototypes, telemetry tools, and pilot training
-- <i class="fa-solid fa-graduation-cap"></i> Computer Science student at Chuka University
-
-## <i class="fa-solid fa-chart-column"></i> GitHub Stats & Streaks
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lewiskinyanjui"><img src="https://www.gitskins.com/api/section/stats?username=lewiskinyanjui&theme=github-dark&mode=dark" alt="lewiskinyanjui's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=lewiskinyanjui&theme=nightowl&hide_border=true&cache_seconds=86400" alt="lewiskinyanjui's GitHub Streak" width="49%" />
+  <a href="https://github.com/lewiskinyanjui437-gif">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A1826,50:FF6347,100:A8DADC&fontColor=DCEEF2&fontSize=44&height=155&section=header&text=Kinyanjui%20Lewis&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Cybersecurity%20%26%20AI&descAlignY=62&descColor=DCEEF2" alt="Kinyanjui Lewis header" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=lewiskinyanjui&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1100&color=FF6347&background=5A182600&center=true&vCenter=true&width=720&height=42&lines=Full-Stack+Software+Engineer+%26+CS+Student+(Chuka+University);Cybersecurity+Labs+%26+Local+AI+Systems;Building+Unify+%26+Flight-Sim+Telemetry+Tools" alt="Typing headlines" />
 </p>
 
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=lewiskinyanjui&theme=github-dark&mode=dark" alt="lewiskinyanjui's Activity Graph" />
+  <a href="https://www.linkedin.com/in/njorogelewiskinyanjui/"><img src="https://img.shields.io/badge/LinkedIn-5A1826?style=for-the-badge&logo=linkedin&logoColor=DCEEF2" alt="LinkedIn" /></a>
+  <a href="mailto:lewiskinyanjui437@gmail.com"><img src="https://img.shields.io/badge/Email-FF6347?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
+  <a href="https://github.com/lewiskinyanjui437-gif"><img src="https://img.shields.io/badge/GitHub-1B263B?style=for-the-badge&logo=github&logoColor=A8DADC" alt="GitHub" /></a>
 </p>
 
-## <i class="fa-solid fa-wrench"></i> Languages & Tools
+---
 
-> ## <i class="fa-solid fa-code"></i> Programming Languages
+## About
+
+I am a Computer Science student at **Chuka University** focused on **full-stack software engineering** and **cybersecurity & AI**. I care about clean architecture, reliable APIs, defensive thinking, and shipping software that solves real campus and operational problems.
+
+| Track | Focus | Proof / Current Work |
+| :--- | :--- | :--- |
+| **Primary: Full-Stack Engineering** | Web apps, APIs, relational/BaaS data layers | React, Next.js, Node.js, Python, MySQL, Supabase |
+| **Primary: Cybersecurity & AI** | Network forensics, Linux labs, local AI workflows | Hands-on security practice and applied AI tooling |
+| **Secondary Edge: Aviation Tech** | Simulation interfaces & telemetry concepts | Flight-sim workflows and cockpit-inspired UI |
+
+- **Current build:** **Unify** — a campus networking app helping university students break the ice and form study/project groups.
+- **Active learning:** Mobile engineering (**Flutter / React Native**) and production security hardening.
+- **Open to:** Junior software engineering internships, backend/full-stack roles, security-minded builds, and open-source collaboration.
+
+---
+
+## Core Stack
+
+### Languages & Frameworks
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-5A1826?style=for-the-badge&logo=python&logoColor=DCEEF2" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-5A1826?style=for-the-badge&logo=javascript&logoColor=FF6347" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-5A1826?style=for-the-badge&logo=cplusplus&logoColor=A8DADC" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-5A1826?style=for-the-badge&logo=rust&logoColor=DCEEF2" alt="Rust" />
+  <img src="https://img.shields.io/badge/React-162432?style=for-the-badge&logo=react&logoColor=A8DADC" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-162432?style=for-the-badge&logo=nextdotjs&logoColor=DCEEF2" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-162432?style=for-the-badge&logo=nodedotjs&logoColor=A8DADC" alt="Node.js" />
+</p>
+
+### Data, Security & Workflow
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-3B121B?style=for-the-badge&logo=mysql&logoColor=A8DADC" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Supabase-3B121B?style=for-the-badge&logo=supabase&logoColor=DCEEF2" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-FF6347?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-3B121B?style=for-the-badge&logo=github&logoColor=A8DADC" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-162432?style=for-the-badge&logo=vscodium&logoColor=A8DADC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Flutter%20(Learning)-5A1826?style=for-the-badge&logo=flutter&logoColor=A8DADC" alt="Flutter" />
+  <img src="https://img.shields.io/badge/React%20Native%20(Learning)-5A1826?style=for-the-badge&logo=react&logoColor=FF6347" alt="React Native" />
+</p>
+
+---
+
+## Activity & Metrics
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" />
+  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=lewiskinyanjui437-gif&show_icons=true&hide_border=true&bg_color=12161F&title_color=FF6347&icon_color=A8DADC&text_color=DCEEF2&ring_color=5A1826&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=lewiskinyanjui437-gif&layout=compact&hide_border=true&bg_color=12161F&title_color=A8DADC&text_color=DCEEF2&langs_count=6" alt="Top Languages" />
 </p>
 
-> ## <i class="fa-solid fa-window-maximize"></i> Frontend
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=lewiskinyanjui437-gif&bg_color=12161F&color=A8DADC&line=FF6347&point=DCEEF2&area=true&area_color=5A1826&hide_border=true" alt="Contribution Graph" />
 </p>
 
-> ## <i class="fa-solid fa-server"></i> Backend
+---
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" />
+  <sub>
+    <i class="fa-solid fa-terminal"></i> Kinyanjui Lewis ·
+    <a href="https://instagram.com/darkstar_flight">Instagram</a> ·
+    <a href="https://tiktok.com/@aero.maverick">TikTok</a>
+  </sub>
 </p>
-
-> ## <i class="fa-solid fa-database"></i> Database
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## <i class="fa-solid fa-cloud"></i> DevOps & Cloud
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## <i class="fa-solid fa-shield"></i> Security, AI & Tools
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
-</p>
-
-## <i class="fa-solid fa-link"></i> Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/njorogelewiskinyanjui/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;" /></a>
-  <a href="mailto:lewiskinyanjui437@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;" /></a>
-</p>
-
-<p align="center"><sub>Kinyanjui Lewis · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lewiskinyanjui">GitSkins</a></sub></p>
