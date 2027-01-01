@@ -1,28 +1,117 @@
-**<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=lewiskinyanjui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=lewiskinyanjui&mode=dark&v=2026-11-11" width="100%" alt="Kinyanjui Lewis's repositories as an aquarium" />
-</picture>
+<!---->
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=lewiskinyanjui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=lewiskinyanjui&mode=dark&v=2026-11-11" width="100%" alt="About Kinyanjui Lewis: Computer science student, currently majoring in software development ,machine learing,cyber security" />
-</picture>
+<h1 align="center">Hi 👋, I'm Kinyanjui Lewis</h1>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=lewiskinyanjui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286659905%3Fu%3Dd258c815fcae91fe6c543a79067bafb2b0f938a0%26v%3D4" alt="lewiskinyanjui stack visual" />
+  <strong><em>✏️ A sentence about you and what you do.</em></strong>
 </p>
 
-<a href="https://github.com/lewiskinyanjui/lewiskinyanjui"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=0&r=lewiskinyanjui&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=0&r=lewiskinyanjui&mode=dark&v=2026-11-11" width="49%" alt="lewiskinyanjui: " /></picture></a> <a href="https://github.com/lewiskinyanjui/Uniconnect_kenya"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=1&r=Uniconnect_kenya&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=1&r=Uniconnect_kenya&mode=dark&v=2026-11-11" width="49%" alt="Uniconnect_kenya: " /></picture></a>
-<a href="https://github.com/lewiskinyanjui/lewiskinyanju"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=2&r=lewiskinyanju&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=lewiskinyanjui&i=2&r=lewiskinyanju&mode=dark&v=2026-11-11" width="49%" alt="lewiskinyanju: " /></picture></a>
+<p align="center">
+  <em>✏️ A sentence about you and what you do.</em>
+  <em>✏️ A sentence about you and what you do.</em>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=lewiskinyanjui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=lewiskinyanjui&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+---
 
-<a href="https://github.com/lewiskinyanjui">GitHub</a>
+## 🚀 About Me
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-**
+- <em>✏️ A sentence about you and what you do.</em>
+- <em>✏️ A sentence about you and what you do.</em>
+- <em>✏️ A sentence about you and what you do.</em>
+- <em>✏️ A sentence about you and what you do.</em>
+
+---
+
+## 🧠 Featured Projects
+
+### 💳 RupeeWave — Banking Backend
+
+<em>✏️ Say this in your own words.</em>
+
+#### Highlights
+
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- PostgreSQL + Supabase migrations
+- <em>✏️ Say this in your own words.</em>
+
+🔗 **Live:** https://rupeewave.vercel.app
+
+📂 **Repository:** https://github.com/lewiskinyanjui?tab=repositories
+
+---
+
+### 🏍️ PillionPal — Ride-Sharing Backend
+
+<em>✏️ Say this in your own words.</em>
+
+#### Highlights
+
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- PostgreSQL-powered backend
+- Structured API architecture
+
+🔗 **Live:** https://pillionpal-api.onrender.com
+
+📂 **Repository:** https://github.com/lewiskinyanjui?tab=repositories
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,c" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
+</p>
+
+### Tools & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lewiskinyanjui"><img height="170" src="https://www.gitskins.com/api/section/stats?username=lewiskinyanjui&theme=github-dark&mode=dark" /></a>
+  <img height="170" src="https://www.gitskins.com/api/section/stack?username=lewiskinyanjui&theme=github-dark&mode=dark" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/your-handle/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:you@example.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+</p>
+
+<p align="center">
+  <em>✏️ A sentence about you and what you do.</em>
+</p>
+
+<p align="center"><sub>Kinyanjui Lewis · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lewiskinyanjui">GitSkins</a></sub></p>
